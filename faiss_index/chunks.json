@@ -1,0 +1,68 @@
+[
+  {
+    "chunk_id": "37664026b9f45501_p1_c1",
+    "document_id": "37664026b9f45501",
+    "source_file": "academic_calendar-v5.pdf",
+    "source_path": "academic_calendar-v5.pdf",
+    "page_number": 1,
+    "page_count": 1,
+    "chunk_index": 0,
+    "text": "University Knowledge Assistant - Academic Calendar (v5) 1. Semesters: Fall and Spring terms with defined registration, add/drop, and withdrawal dates. 2. Assessments: Midterms, lab evaluations, final exams, and project defenses follow published schedules. 3. Holidays: Official gazetted and university holidays are announced on the registrar noticeboard. 4. Result Declaration: Provisional results and grade appeals occur after board approval.",
+    "file_sha256": "37664026b9f455014d25ea904e0f6804785615bfd8185e858b7137933a5a3e3e"
+  },
+  {
+    "chunk_id": "3cf8afd09ae7a072_p1_c1",
+    "document_id": "3cf8afd09ae7a072",
+    "source_file": "admission_guidelines-v5.pdf",
+    "source_path": "admission_guidelines-v5.pdf",
+    "page_number": 1,
+    "page_count": 1,
+    "chunk_index": 0,
+    "text": "University Knowledge Assistant - Admission Guidelines (v5) 1. Eligibility: Applicants must meet minimum academic qualifications and program prerequisites. 2. Application & Tests: Submit transcripts, CNIC/B-Form, and complete entry test/interview steps. 3. Merit Lists & Offers: Seats are allocated by merit and quota rules; confirm within the offer deadline. 4. Transfer Credits: Prior coursework transfers require syllabus mapping and dean approval.",
+    "file_sha256": "3cf8afd09ae7a0729ca9fb3b764352ce4a7e2cbd494127d09fdf24f8433e9b33"
+  },
+  {
+    "chunk_id": "610c93369664dd3a_p1_c1",
+    "document_id": "610c93369664dd3a",
+    "source_file": "examination_rules-v5.pdf",
+    "source_path": "examination_rules-v5.pdf",
+    "page_number": 1,
+    "page_count": 1,
+    "chunk_index": 0,
+    "text": "University Knowledge Assistant - Examination Rules (v5) 1. Eligibility: Valid student ID/roll number slip and attendance compliance are required. 2. Conduct: Mobile phones, smartwatches, and unauthorized notes are prohibited in exam halls. 3. Grading & Retakes: Make-up and retake rules follow department and controller of examinations policy. 4. Rechecking: Paper review/re-totaling requests must be filed within the announced window.",
+    "file_sha256": "610c93369664dd3ab98affe82188e0ef5ce2264fd8d572f2fdcfbe00a72f7789"
+  },
+  {
+    "chunk_id": "39c97883382fcfab_p1_c1",
+    "document_id": "39c97883382fcfab",
+    "source_file": "fee_policy-v5.pdf",
+    "source_path": "fee_policy-v5.pdf",
+    "page_number": 1,
+    "page_count": 1,
+    "chunk_index": 0,
+    "text": "University Knowledge Assistant - Fee Policy (v5) 1. Tuition & Dues: Semester tuition must be paid by the published due date to avoid late surcharges. 2. Payment Channels: Approved bank challans, online portals, and authorized transfer methods. 3. Refunds & Adjustments: Course drop/withdrawal refunds follow the academic add/drop schedule. 4. Clearances: Pending dues can block exam slips, transcripts, or portal registration.",
+    "file_sha256": "39c97883382fcfab397d4709f9086033eee1093d3ce40eaab3c3a38c06ff079e"
+  },
+  {
+    "chunk_id": "133dad23cd7646b4_p1_c1",
+    "document_id": "133dad23cd7646b4",
+    "source_file": "scholarship_policy-v5.pdf",
+    "source_path": "scholarship_policy-v5.pdf",
+    "page_number": 1,
+    "page_count": 1,
+    "chunk_index": 0,
+    "text": "University Knowledge Assistant - Scholarship Policy (v5) 1. Merit Scholarships: Awarded based on CGPA thresholds and semester standing. 2. Need-Based Aid: Requires verified household income documentation and financial aid committee review. 3. Renewal Rules: Recipients must maintain the required CGPA and avoid disciplinary probation. 4. Deadlines: Applications are submitted before each semester’s financial aid cutoff date.",
+    "file_sha256": "133dad23cd7646b459d90d8a2df5d109a5d1db545fd3467e9e49be9e13eefd20"
+  },
+  {
+    "chunk_id": "4fbb5329b395f175_p1_c1",
+    "document_id": "4fbb5329b395f175",
+    "source_file": "student_handbook-v5.pdf",
+    "source_path": "student_handbook-v5.pdf",
+    "page_number": 1,
+    "page_count": 1,
+    "chunk_index": 0,
+    "text": "University Knowledge Assistant - Student Handbook (v5) 1. Orientation & ID Cards: New students must complete enrollment verification and collect their ID card during the first two weeks. 2. Attendance Policy: Minimum 75% attendance is required in lectures and lab sessions to sit for final examinations. 3. Code of Conduct: Academic integrity, respectful campus behavior, and proper lab safety are mandatory. 4. Advising & Support: Students can consult department advisors for course registration, prerequisites, and degree audits.",
+    "file_sha256": "4fbb5329b395f1751ebbe62f3de3d2c63326ef2a15b997adf72619f0422b5b0a"
+  }
+]

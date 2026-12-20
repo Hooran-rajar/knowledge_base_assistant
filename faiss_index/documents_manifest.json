@@ -1,0 +1,56 @@
+[
+  {
+    "document_id": "37664026b9f45501",
+    "file_name": "academic_calendar-v5.pdf",
+    "source_path": "academic_calendar-v5.pdf",
+    "page_count": 1,
+    "extracted_pages": 1,
+    "chunk_count": 1,
+    "file_sha256": "37664026b9f455014d25ea904e0f6804785615bfd8185e858b7137933a5a3e3e"
+  },
+  {
+    "document_id": "3cf8afd09ae7a072",
+    "file_name": "admission_guidelines-v5.pdf",
+    "source_path": "admission_guidelines-v5.pdf",
+    "page_count": 1,
+    "extracted_pages": 1,
+    "chunk_count": 1,
+    "file_sha256": "3cf8afd09ae7a0729ca9fb3b764352ce4a7e2cbd494127d09fdf24f8433e9b33"
+  },
+  {
+    "document_id": "610c93369664dd3a",
+    "file_name": "examination_rules-v5.pdf",
+    "source_path": "examination_rules-v5.pdf",
+    "page_count": 1,
+    "extracted_pages": 1,
+    "chunk_count": 1,
+    "file_sha256": "610c93369664dd3ab98affe82188e0ef5ce2264fd8d572f2fdcfbe00a72f7789"
+  },
+  {
+    "document_id": "39c97883382fcfab",
+    "file_name": "fee_policy-v5.pdf",
+    "source_path": "fee_policy-v5.pdf",
+    "page_count": 1,
+    "extracted_pages": 1,
+    "chunk_count": 1,
+    "file_sha256": "39c97883382fcfab397d4709f9086033eee1093d3ce40eaab3c3a38c06ff079e"
+  },
+  {
+    "document_id": "133dad23cd7646b4",
+    "file_name": "scholarship_policy-v5.pdf",
+    "source_path": "scholarship_policy-v5.pdf",
+    "page_count": 1,
+    "extracted_pages": 1,
+    "chunk_count": 1,
+    "file_sha256": "133dad23cd7646b459d90d8a2df5d109a5d1db545fd3467e9e49be9e13eefd20"
+  },
+  {
+    "document_id": "4fbb5329b395f175",
+    "file_name": "student_handbook-v5.pdf",
+    "source_path": "student_handbook-v5.pdf",
+    "page_count": 1,
+    "extracted_pages": 1,
+    "chunk_count": 1,
+    "file_sha256": "4fbb5329b395f1751ebbe62f3de3d2c63326ef2a15b997adf72619f0422b5b0a"
+  }
+]

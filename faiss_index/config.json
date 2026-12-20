@@ -1,0 +1,25 @@
+{
+  "application": "University Academic Knowledge Assistant",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "vector_database": "FAISS",
+  "index_type": "IndexFlatIP",
+  "similarity_metric": "cosine_similarity",
+  "normalized_embeddings": true,
+  "chunk_size": 1200,
+  "chunk_overlap": 200,
+  "total_documents": 6,
+  "total_chunks": 6,
+  "total_vectors": 6,
+  "created_at_utc": "2026-12-20T11:13:24.225677+00:00",
+  "metadata_fields": [
+    "chunk_id",
+    "document_id",
+    "source_file",
+    "source_path",
+    "page_number",
+    "page_count",
+    "chunk_index",
+    "file_sha256"
+  ]
+}
