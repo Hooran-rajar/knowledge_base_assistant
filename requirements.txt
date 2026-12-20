@@ -1,0 +1,15 @@
+
+# Web application
+streamlit==1.68.0
+
+# LLM integration
+groq>=0.31.0,<2.0.0
+
+# Vector database
+faiss-cpu>=1.12.0,<2.0.0
+
+# Embedding model
+sentence-transformers>=5.1.0,<6.0.0
+
+# Numerical operations
+numpy>=1.26.0,<3.0.0
